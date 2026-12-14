@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Santas Christmas Ride</title>
+  <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+</head>
+<body>
+
+<a-scene background="color: #071b36">
+
+  <!-- Winterlandschaft -->
+  <a-sky color="#071b36"></a-sky>
+  <a-plane rotation="-90 0 0"
+    width="200" height="200"
+    color="#ffffff"></a-plane>
+
+  <!-- Mond -->
+  <a-sphere position="0 15 -35"
+    radius="4" color="#fff4c2"></a-sphere>
+
+  <!-- Sterne -->
+  <a-entity id="stars">
+    <a-sphere position="-8 8 -20" radius="0.15" color="white"></a-sphere>
+    <a-sphere position="5 11 -25" radius="0.15" color="white"></a-sphere>
+    <a-sphere position="12 7 -18" radius="0.15" color="white"></a-sphere>
+    <a-sphere position="-15 12 -30" radius="0.15" color="white"></a-sphere>
+    <a-sphere position="0 13 -15" radius="0.15" color="white"></a-sphere>
+  </a-entity>
+
+  <!-- Weihnachtsbäume -->
+  <a-cone position="-5 2 -12" radius-bottom="2"
+    height="4" color="#087a42"></a-cone>
+  <a-cone position="6 2 -16" radius-bottom="2"
+    height="4" color="#087a42"></a-cone>
+  <a-cone position="-10 2 -25" radius-bottom="2"
+    height="4" color="#087a42"></a-cone>
+
+  <!-- Rentierschlitten -->
+  <a-box position="0 1.2 -3"
+    width="2.5" height="0.3" depth="1.5"
+    color="#8b4513"></a-box>
+
+  <a-box position="0 1.6 -3"
+    width="1.8" height="0.6" depth="1"
+    color="#c62828"></a-box>
+
+  <!-- Rentier -->
+  <a-sphere position="0 1.8 -6"
+    radius="0.65" color="#8b4513"></a-sphere>
+  <a-sphere position="0 2.4 -6"
+    radius="0.4" color="#8b4513"></a-sphere>
+  <a-sphere position="0 2.4 -5.65"
+    radius="0.15" color="red"></a-sphere>
+
+  <!-- Kamera -->
+  <a-camera position="0 2.5 2">
+    <a-cursor color="#ffcc00"></a-cursor>
+  </a-camera>
+
+</a-scene>
+</body>
+</html>
